@@ -1,0 +1,2 @@
+import type { Config } from 'tailwindcss';
+export default { content:['./app/**/*.{js,ts,jsx,tsx,mdx}','./components/**/*.{js,ts,jsx,tsx,mdx}'], theme:{extend:{colors:{ink:'#050505',card:'#0F0F0F',primary:'#2563EB',secondary:'#8B5CF6',muted:'#A1A1AA'},fontFamily:{sans:['var(--font-space)','sans-serif']}}},plugins:[] } satisfies Config;
